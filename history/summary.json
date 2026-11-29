@@ -24,9 +24,9 @@
     "slug": "feedaty-widget",
     "status": "degraded",
     "uptime": "98.53%",
-    "uptimeDay": "96.85%",
+    "uptimeDay": "96.00%",
     "uptimeWeek": "74.23%",
-    "uptimeMonth": "52.04%",
+    "uptimeMonth": "52.01%",
     "uptimeYear": "93.99%",
     "time": 826,
     "timeDay": 942,
@@ -78,7 +78,7 @@
       "2026-11-26": 215,
       "2026-11-27": 455,
       "2026-11-28": 172,
-      "2026-11-29": 1
+      "2026-11-29": 13
     }
   }
 ]
