@@ -11,7 +11,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 356,
-    "timeDay": 393,
+    "timeDay": 374,
     "timeWeek": 393,
     "timeMonth": 402,
     "timeYear": 356,
@@ -22,20 +22,19 @@
     "url": "https://widget.feedaty.com/public/js/feedaty.js?merchant=10213975&style_ver=2021&data-sku=36263",
     "icon": "https://icons.duckduckgo.com/ip3/widget.feedaty.com.ico",
     "slug": "feedaty-widget",
-    "status": "up",
-    "uptime": "98.21%",
-    "uptimeDay": "53.29%",
+    "status": "degraded",
+    "uptime": "98.22%",
+    "uptimeDay": "53.27%",
     "uptimeWeek": "58.36%",
-    "uptimeMonth": "58.52%",
-    "uptimeYear": "92.53%",
+    "uptimeMonth": "58.55%",
+    "uptimeYear": "92.60%",
     "time": 871,
-    "timeDay": 1002,
+    "timeDay": 1030,
     "timeWeek": 1103,
-    "timeMonth": 1107,
+    "timeMonth": 1109,
     "timeYear": 879,
     "dailyMinutesDown": {
-      "2026-10-28": 795,
-      "2026-10-27": 26,
+      "2026-10-28": 469,
       "2026-10-29": 877,
       "2026-10-30": 866,
       "2026-10-31": 661,
@@ -90,7 +89,8 @@
       "2026-12-22": 967,
       "2026-12-23": 315,
       "2026-12-24": 367,
-      "2026-12-25": 673
+      "2026-12-25": 673,
+      "2026-12-26": 0
     }
   }
 ]
