@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 356,
     "timeDay": 345,
-    "timeWeek": 404,
+    "timeWeek": 405,
     "timeMonth": 384,
     "timeYear": 356,
     "dailyMinutesDown": {}
@@ -24,13 +24,13 @@
     "slug": "feedaty-widget",
     "status": "degraded",
     "uptime": "98.21%",
-    "uptimeDay": "40.14%",
-    "uptimeWeek": "51.09%",
-    "uptimeMonth": "57.08%",
-    "uptimeYear": "92.55%",
+    "uptimeDay": "37.78%",
+    "uptimeWeek": "50.30%",
+    "uptimeMonth": "56.83%",
+    "uptimeYear": "92.52%",
     "time": 873,
-    "timeDay": 1864,
-    "timeWeek": 1248,
+    "timeDay": 1993,
+    "timeWeek": 1257,
     "timeMonth": 1154,
     "timeYear": 880,
     "dailyMinutesDown": {
@@ -90,7 +90,7 @@
       "2026-12-24": 367,
       "2026-12-25": 673,
       "2026-12-26": 861,
-      "2026-12-27": 0
+      "2026-12-27": 109
     }
   }
 ]
